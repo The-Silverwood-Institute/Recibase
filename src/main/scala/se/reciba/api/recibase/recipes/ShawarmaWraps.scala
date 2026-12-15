@@ -58,7 +58,7 @@ case object ShawarmaWraps extends Recipe {
     "Start with sweet potatoes because they take the longest to roast.",
     "Spread the sweet potatoes out on a large roasting tray then drizzle with olive oil, the spice mix, salt and pepper. Roast for 30-40 minutes.",
     "Repeat the process for the red pepper, red onion and garlic. Roasting them for 20-30 minutes.",
-    "Shortly before serving, heat up the shawarma kebab pieces in the oven for 5 minutes.",
+    "Shortly before serving, pan fry the shawarma kebab pieces on a medium heat for 5 minutes.",
     "Microwave the wraps per packet instructions.",
     "If you're using mayonaise then mix it with siracha.",
     "Spread siracha mayonaise or yoghurt on the wraps then add the roasted vegetables and mince. Garnish with fresh coriander."
