@@ -1,7 +1,7 @@
 val Http4sVersion = "1.0.0-M50"
 val TapirVersion = "1.14.4"
 val Specs2Version = "5.11.0"
-val LogbackVersion = "1.6.9"
+val LogbackVersion = "1.6.10"
 val EnumeratumVersion = "1.9.9"
 
 lazy val root = (project in file("."))
