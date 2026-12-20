@@ -27,7 +27,7 @@ case object CranberryRelish extends Recipe {
     Ingredient("Cranberries", "450g"),
     Ingredient("Redcurrant jelly", "2 tbsp"),
     Ingredient("Cinnamon stick", "1"),
-    Ingredient("Vegetable oil", "tbsp")
+    Ingredient("Vegetable oil")
   )
   val method = List(
     "Gently cook the onions in the oil and sugar for about 20 minutes, stirring frequently, until soft and caramelised.",
